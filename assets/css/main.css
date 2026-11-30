@@ -16,3 +16,12 @@
     overflow-x: hidden;
   }
 }
+
+/* Long unbreakable strings (URLs, inline code) must wrap at the container
+   edge instead of being clipped by .prose's overflow-x: clip above.
+   `overflow-wrap: anywhere` breaks only what cannot fit, keeping normal
+   prose wrapping untouched; markdown source stays free of manual breaks. */
+.prose a,
+.prose code {
+  overflow-wrap: anywhere;
+}
