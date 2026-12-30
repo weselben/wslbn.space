@@ -11,11 +11,11 @@
     "wrangler:deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
-    "@nuxtjs/color-mode": "^4.1.0",
+    "@nuxt/content": "^3.17.1",
+    "@nuxtjs/color-mode": "^4.2.0",
     "better-sqlite3": "^12.5.0",
-    "nuxt": "^4.6.4",
-    "vue": "^3.5.46",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
     "vue-router": "^5.5.1"
   },
   "devDependencies": {
